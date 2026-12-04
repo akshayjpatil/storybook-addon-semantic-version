@@ -5,6 +5,12 @@ updates:
     schedule:
       interval: daily
     open-pull-requests-limit: 20
+    # @rollup/plugin-typescript does not support TypeScript 7 (its root export
+    # has no ModuleKind/ScriptTarget), so don't propose major bumps past 5.x
+    # until the plugin supports it. See PR fixing the unit-tests build.
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 6.0.0"]
     groups:
       security-patches:
         applies-to: security-updates
