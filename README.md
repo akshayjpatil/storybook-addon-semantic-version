@@ -22,6 +22,7 @@ Storybook addon for managing semantically versioned component libraries. Deploy 
 | `2.x` | `>=8 <10` | ≥18 |
 | `3.x` | `>=8 <10` | ≥18 |
 | `4.x` | `>=8 <12` (including Storybook 11) | ≥22.12 for Storybook 11 |
+| `5.x` | `>=8 <12` (Storybook 11) | ≥22.12 for Storybook 11 |
 
 > **Note:** Storybook 11 requires Node.js 22.12 or later. This addon doesn't support hot reloading; static builds are required.
 
