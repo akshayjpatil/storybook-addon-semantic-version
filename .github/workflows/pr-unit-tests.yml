@@ -5,9 +5,15 @@ on:
     branches:
       - main
 
+# A newer push supersedes older runs on the same PR instead of queueing behind them.
+concurrency:
+  group: pr-unit-tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   unit-tests:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: read
     steps:
@@ -26,10 +32,13 @@ jobs:
       - name: Build addon
         run: npm run build
 
+      - name: Typecheck
+        run: npm run typecheck
+
       - name: Run unit tests
         run: npm test
 
-      - name: Validate Storybook 11 compatibility
+      - name: Validate Storybook @next compatibility
         run: |
           npm install --no-save --legacy-peer-deps storybook@next
           npm run build
