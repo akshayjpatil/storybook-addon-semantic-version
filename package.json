@@ -1,6 +1,6 @@
 {
   "name": "storybook-addon-semantic-version",
-  "version": "4.2.0",
+  "version": "5.0.0",
   "description": "Storybook addon for deploying sematically versioned components",
   "author": "akshay patil",
   "license": "MIT",
@@ -94,7 +94,7 @@
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.0",
-    "storybook": "^10.0.0",
+    "storybook": "^11.0.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.2",
     "@types/node": "^26.6.5",
